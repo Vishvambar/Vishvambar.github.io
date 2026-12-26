@@ -1,0 +1,59 @@
+{
+  "dataset": {
+    "train_rows": 6210,
+    "val_rows": 1287,
+    "test_rows": 1415,
+    "train_units": 28,
+    "val_units": 6,
+    "test_units": 6,
+    "n_features": 171
+  },
+  "models": {
+    "baseline_ridge_logreg": {
+      "pr_auc": 0.9495969386642449,
+      "mae": 11.759671076832234,
+      "brier_score": 0.0328345393700733
+    },
+    "HistGradientBoosting": {
+      "pr_auc": 0.9605735699732498,
+      "mae": 10.509264913873334,
+      "brier_score": 0.022920406303263478
+    }
+  },
+  "retrieval": {
+    "n_queries": 24,
+    "n_in_domain": 18,
+    "n_out_of_domain": 6,
+    "confidence_threshold": 0.38,
+    "recall_at_3": 1.0,
+    "abstention_accuracy": 1.0
+  },
+  "example_supported": {
+    "id": "Q01",
+    "type": "in_domain",
+    "status": "supported",
+    "top_score": 0.5953,
+    "expected_doc": "sop-01-lpt-exhaust-overtemp.md",
+    "retrieved_docs": [
+      "sop-01-lpt-exhaust-overtemp.md",
+      "sop-01-lpt-exhaust-overtemp.md",
+      "sop-01-lpt-exhaust-overtemp.md"
+    ],
+    "citations": [
+      "[sop-01-lpt-exhaust-overtemp.md#scope-and-triggers]",
+      "[sop-01-lpt-exhaust-overtemp.md#diagnostic-checks]",
+      "[sop-01-lpt-exhaust-overtemp.md#recommended-corrective-actions]"
+    ],
+    "hit_at_3": true,
+    "reciprocal_rank": 1.0,
+    "ndcg_at_3": 1.0
+  },
+  "example_abstained": {
+    "id": "N04",
+    "type": "out_of_domain",
+    "query": "quarterly airline marketing budget spreadsheet revenue forecast",
+    "status": "insufficient_evidence",
+    "top_score": 0.0139,
+    "abstained_correctly": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "summary": {
+    "pass": 489,
+    "warn": 11,
+    "fail": 0,
+    "total": 500
+  },
+  "cases": [
+    {
+      "id": "case_37",
+      "verdict": "PASS",
+      "evidence": "PASS",
+      "reasoning": "PASS",
+      "decision": "PASS",
+      "detail": "All checks passed (allocations=2, unallocated=$30, refs=6)."
+    },
+    {
+      "id": "case_52",
+      "verdict": "PASS",
+      "evidence": "PASS",
+      "reasoning": "PASS",
+      "decision": "PASS",
+      "detail": "Confounded arm ab-test_52/arm_02 kept unpooled"
+    },
+    {
+      "id": "case_71",
+      "verdict": "WARN",
+      "evidence": "PASS",
+      "reasoning": "PASS",
+      "decision": "PASS",
+      "detail": "Required 1 verifier repair turn"
+    }
+  ],
+  "source": "https://raw.githubusercontent.com/Vishvambar/hackerrank-orchestrate-december26/main/code/evaluation/evaluation.md"
+}
