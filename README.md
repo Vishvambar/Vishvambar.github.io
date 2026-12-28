@@ -1,6 +1,6 @@
 # Vishvambar Udavant — AI engineering portfolio
 
-V4: research-notebook design, project case studies, interactive architecture diagrams, evaluation evidence and IEEE CIS research.
+V4: research-notebook design, project case studies, interactive architecture diagrams, evaluation evidence and IEEE CIS research. December 28 update adds CampusLens Local and VeriDistrict, with scoped benchmarks, limitations and AI-assisted development disclosures.
 
 Live site: https://vishvambar.github.io/
 

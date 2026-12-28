@@ -21,6 +21,10 @@
     });
     groups.forEach(group => { const n = group.querySelectorAll('.project:not([hidden])').length; group.hidden = n === 0; group.dataset.visibleCount = String(n); });
     if (more) more.hidden = !document.querySelector('#more-projects .project:not([hidden])');
+    for (const [id, group] of [['recent-heading', '.recent-grid'], ['flagship-heading', '.original-grid']]) {
+      const heading = document.getElementById(id);
+      if (heading) heading.hidden = !document.querySelector(group + ' .project:not([hidden])');
+    }
     if (status) status.textContent = count + (count === 1 ? ' project' : ' projects') + ' displayed';
     if (updateURL) {
       const url = new URL(location.href);

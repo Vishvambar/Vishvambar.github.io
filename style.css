@@ -319,3 +319,8 @@ body{font-feature-settings:"kern";line-height:1.65}
 @media(max-width:1080px){.nav nav{gap:13px}.hero{gap:30px}.flow-diagram{grid-template-columns:repeat(2,minmax(0,1fr))}.benchmark-pair{grid-template-columns:1fr}}
 @media(max-width:760px){.hero{padding-top:29px;gap:22px}.hero h1{font-size:clamp(3.3rem,11vw,4.6rem)}.nav nav{gap:6px}.nav nav a{font-size:.82rem}.navinner{min-height:0}.proof-panel{padding:18px}.section{padding:32px 0}.recognition-strip{padding:3px 0}.research-card{grid-template-columns:1fr;padding:18px;gap:18px}.research-graphic{padding:16px}.contact{padding:26px 19px;margin-top:24px}.flow-diagram{grid-template-columns:repeat(2,minmax(0,1fr))}.ledger-entry.two .evidence-line b{font-size:2.1rem}}
 @media(max-width:420px){.nav nav a{font-size:.78rem;min-width:39px}.navsurname{display:none}.ledger-entry.two .entry-kicker{font-size:.7rem}.flow-diagram{grid-template-columns:1fr}.ledger-id strong{font-size:1.15rem}.ledger-entry.two{gap:10px}.ledger-entry.two>a+a{padding-left:10px}.clinical-score{flex-wrap:wrap}}
+
+/* December 28: two recent builds, using the existing notebook project cards. */
+.recent-grid { margin-bottom: 24px; }
+#recent-heading { margin-top: 18px; }
+@media (min-width:761px) { .recent-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
